@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **GenAI-Inventory** is a full-stack inventory management system developed as a university software engineering project. It combines a Java EE web application with a lightweight Python Flask API to provide both core inventory operations and AI-assisted analytics.
 
@@ -23,35 +23,35 @@ This project was built for academic purposes and demonstrates practical integrat
 
 ---
 
-## ✨ Features
+## Features
 
-### 🔐 Authentication
+### Authentication
 - User login and session management
 - Session-based access control
 
-### 📦 Inventory Management
+### Inventory Management
 - Add, update, and remove products
 - Real-time stock level tracking
 - Low-stock alerts
 
-### 🧾 Sales Management
+### Sales Management
 - Record sales transactions
 - Invoice and billing support
 - Sales history view
 
-### 📊 Dashboard & Reports
+### Dashboard & Reports
 - Sales and inventory summary dashboard
 - Visual analytics with Chart.js
 - Exportable reports
 
-### 🤖 AI Insights (Flask API)
+### AI Insights (Flask API)
 - Inventory restocking recommendations
 - Sales trend analysis
 - AI-powered stock movement predictions
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology      | Role                                         |
 |-----------------|----------------------------------------------|
@@ -68,7 +68,7 @@ This project was built for academic purposes and demonstrates practical integrat
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 GenAI-Inventory/
@@ -98,7 +98,7 @@ GenAI-Inventory/
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 Make sure the following are installed before setting up the project.
 
@@ -113,7 +113,7 @@ Make sure the following are installed before setting up the project.
 
 ---
 
-## 🗄️ Database Setup
+## Database Setup
 
 ### 1. Start MySQL and create the database
 
@@ -164,7 +164,7 @@ SHOW TABLES;
 
 ---
 
-## 🐍 Python AI API Setup
+## Python AI API Setup
 
 The `ai_api` folder is located at the **project root**, not inside `IMS_D43`.
 
@@ -209,7 +209,7 @@ deactivate
 
 ---
 
-## ☕ Java Application Setup
+## Java Application Setup
 
 ### 1. Open the project in NetBeans
 - Launch NetBeans IDE.
@@ -231,18 +231,18 @@ deactivate
 
 ---
 
-## 🔑 Default Login Credentials
+## Default Login Credentials
 
 | Username | Password  |
 |----------|-----------|
 | `admin`  | `admin123`|
 | `staff1`  | `staff123`|
 
-> ⚠️ **Warning:** Change default credentials before deploying to any non-local environment.
+> **Warning:** Change default credentials before deploying to any non-local environment.
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Login Page
 ![Login Page](screenshots/login.png)
@@ -261,7 +261,7 @@ deactivate
 
 ---
 
-## 🔒 Security Notes
+## Security Notes
 
 This is an academic project. Before using in any production or publicly accessible environment:
 
@@ -273,7 +273,7 @@ This is an academic project. Before using in any production or publicly accessib
 
 ---
 
-## 🚫 GitHub — What Not to Commit
+## GitHub — What Not to Commit
 
 Make sure your `.gitignore` excludes the following:
 
@@ -300,7 +300,7 @@ These files are either machine-generated, environment-specific, or potentially c
 
 ---
 
-## 👤 Author
+## Author
 
 **Dulmina**
 Higher National Diploma in Information Technology (NVQ Level 6)
