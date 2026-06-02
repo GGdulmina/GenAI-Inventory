@@ -303,8 +303,9 @@ These files are either machine-generated, environment-specific, or potentially c
 ## Author
 
 **Dulmina**
-Higher National Diploma in Information Technology (NVQ Level 6)
-Sri Lanka Institute of Advanced Technological Education (SLAITE)
+* **GitHub:** [@ggdulmina](https://github.com/ggdulmina)
+* **Institution:** Sri Lanka Institute of Advanced Technological Education (SLIATE)
+* **Qualification:** Higher National Diploma in Information Technology (NVQ Level 6)
 
 ---
 
