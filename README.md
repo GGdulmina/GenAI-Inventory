@@ -3,68 +3,71 @@
 > A Smart Inventory Management System built with Java JSP/Servlets and a Python Flask AI microservice, backed by MySQL.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP-Servlet-007396?style=for-the-badge&logo=java&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-007396?style=for-the-badge&logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apache-tomcat&logoColor=black)
+![Apache Tomcat](https://img.shields.io/badge/Tomcat-10+-F8DC75?style=for-the-badge&logo=apache-tomcat&logoColor=black)
 
 ---
 
 ## Project Overview
 
-**GenAI-Inventory** is a full-stack inventory management system developed as a university software engineering project. It combines a Java EE web application with a lightweight Python Flask API to provide both core inventory operations and AI-assisted analytics.
+**GenAI-Inventory** is a full-stack inventory management system built for an academic software engineering project.
 
-- The **Java web application** (`IMS_D43`) handles all core business logic: authentication, product management, sales recording, and report generation — deployed on Apache Tomcat.
-- The **Flask AI microservice** (`ai_api`) exposes REST endpoints that analyse inventory and sales data to generate restocking recommendations and sales trend insights.
-- **MySQL** serves as the persistent data store for both layers.
+It combines:
+- A **Jakarta Servlet/JSP web application (IMS_D43)** deployed on Apache Tomcat
+- A **Python Flask AI microservice** for analytics and predictions
+- A **MySQL database** for persistent storage
 
-This project was built for academic purposes and demonstrates practical integration of Java EE and Python microservices in a multi-tier architecture.
+### Architecture
+- Java Web App → Handles authentication, inventory, sales, reports
+- Flask API → AI insights, restock prediction, trend analysis
+- MySQL → Central data storage
 
 ---
 
 ## Features
 
 ### Authentication
-- User login and session management
+- Secure login system
 - Session-based access control
 
 ### Inventory Management
-- Add, update, and remove products
-- Real-time stock level tracking
-- Low-stock alerts
+- Add / update / delete products
+- Stock level tracking
+- Low-stock detection
 
 ### Sales Management
 - Record sales transactions
-- Invoice and billing support
-- Sales history view
+- Invoice generation
+- Sales history tracking
 
 ### Dashboard & Reports
-- Sales and inventory summary dashboard
-- Visual analytics with Chart.js
+- Summary dashboard
+- Sales & inventory analytics
+- Chart.js visualisation
 - Exportable reports
 
 ### AI Insights (Flask API)
-- Inventory restocking recommendations
-- Sales trend analysis
-- AI-powered stock movement predictions
+- Stock replenishment suggestions
+- Sales trend forecasting
+- Inventory movement predictions
 
 ---
 
 ## Technologies Used
 
-| Technology      | Role                                         |
-|-----------------|----------------------------------------------|
-| Java (JDK 17+)  | Core backend language                        |
-| JSP             | Server-side HTML rendering                   |
-| Java Servlets   | Request handling and business logic routing  |
-| JDBC            | Java-to-MySQL database connectivity          |
-| Apache Tomcat   | Java web application server                  |
-| MySQL           | Relational database for all application data |
-| Python 3        | AI microservice language                     |
-| Flask           | Lightweight REST API framework               |
-| Bootstrap       | Responsive frontend UI                       |
-| Chart.js        | Dashboard data visualisation                 |
+| Layer | Technology |
+|------|------------|
+| Backend | Java (JDK 17+) |
+| Web Framework | Jakarta Servlet + JSP |
+| Server | Apache Tomcat 10.1+ |
+| Database | MySQL 8+ |
+| ORM Layer | JDBC |
+| AI Service | Python 3 + Flask |
+| Frontend | JSP, HTML, CSS, Bootstrap |
+| Charts | Chart.js |
 
 ---
 
@@ -72,27 +75,30 @@ This project was built for academic purposes and demonstrates practical integrat
 
 ```
 GenAI-Inventory/
-├── ai_api/                     # Python Flask AI microservice
-│   ├── app.py                  # Flask application entry point and API routes
-│   └── requirements.txt        # Python package dependencies
+├── ai_api/ # Flask AI microservice
+│ ├── app.py
+│ └── requirements.txt
 │
-├── IMS_D43/                    # Java web application (NetBeans project)
-│   ├── src/                    # Java source files
-│   │   └── java/
-│   │       ├── dao/            # Data Access Objects (database layer)
-│   │       ├── model/          # Entity/model classes
-│   │       └── servlet/        # Servlet controllers
-│   ├── web/                    # Web resources
-│   │   ├── WEB-INF/
-│   │   │   └── web.xml         # Servlet configuration
-│   │   ├── *.jsp               # JSP view pages
-│   │   ├── css/                # Stylesheets
-│   │   └── js/                 # JavaScript files
-│   ├── build.xml               # Ant build file
-│   └── nbproject/              # NetBeans project metadata
+├── IMS_D43/ # Java Web Application
+│ ├── src/
+│ │ └── java/
+│ │ ├── dao/
+│ │ ├── model/
+│ │ └── servlet/
+│ │
+│ ├── web/
+│ │ ├── WEB-INF/
+│ │ │ ├── web.xml
+│ │ │ └── lib/
+│ │ ├── *.jsp
+│ │ ├── css/
+│ │ └── js/
+│ │
+│ ├── build.xml
+│ └── nbproject/
 │
-├── generate_sales.py           # Utility script for generating sample sales data
-├── inventory_db.sql            # MySQL database schema and seed data
+├── inventory_db.sql
+├── generate_sales.py
 └── README.md
 ```
 
@@ -100,37 +106,20 @@ GenAI-Inventory/
 
 ## Prerequisites
 
-Make sure the following are installed before setting up the project.
-
-| Requirement        | Version     | Notes                              |
-|--------------------|-------------|------------------------------------|
-| Java JDK           | 17+         | Required for building and running  |
-| Apache Tomcat      | 10+         | Java web application server        |
-| MySQL Server       | 8.0+        | Database server                    |
-| Python             | 3.10+       | For the Flask AI microservice      |
-| Git                | Latest      | Version control                    |
-| NetBeans IDE       | 17+         | Recommended Java IDE               |
+|_Tool         _|_      Version    _|
+| Java JDK      |        17+        |
+| Apache Tomcat |        10.1+      |
+| MySQL         |        8+         |
+| Python        |        3.10+      |
+|_Git          _|_       Latest    _|
 
 ---
 
 ## Database Setup
 
-### 1. Start MySQL and create the database
-
-**Windows (MySQL Shell or Command Prompt):**
-```sql
-mysql -u root -p
-CREATE DATABASE inventory_db;
-EXIT;
-```
-
-**Linux / macOS:**
-```bash
-sudo mysql -u root -p
-```
+### 1. Create database
 ```sql
 CREATE DATABASE inventory_db;
-EXIT;
 ```
 
 ### 2. Import the schema and seed data
